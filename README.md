@@ -82,5 +82,12 @@ cargo run --release
 
 ---
 
+## How It Is Written
+
+I write all of Whitespine's engine code myself. Language models are used only to explain ideas, review my code
+and edit the documents, including the development guide in [PLAN.md](PLAN.md).
+
+---
+
 ## License
 GPL-3.0-or-later. See [LICENSE](LICENSE).
