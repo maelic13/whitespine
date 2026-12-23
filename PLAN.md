@@ -221,5 +221,6 @@ alternatives lost.
 
 - [EXPERIMENTS.md](EXPERIMENTS.md): every match, tune and fit, with its
   prediction and result.
+- [CHANGELOG.md](CHANGELOG.md): what changed for users in each release.
 - [docs/glossary.md](docs/glossary.md): the vocabulary, in a sentence each.
 - The previous, much more prescriptive plan is in Git: `git show c89ab35:PLAN.md`.

@@ -178,7 +178,7 @@ publishes only if all of it worked.
 
 **How a release goes.**
 
-1. Keep a `CHANGELOG.md` with an *Unreleased* section at the top. Each pull request that a
+1. [CHANGELOG.md](../CHANGELOG.md) has an *Unreleased* section at the top. Each pull request that a
    user would notice adds a line. At release time the section gets its number and date.
 2. A small release branch sets the version in `Cargo.toml` and closes the changelog. It
    goes through 0.6 like any other change.
